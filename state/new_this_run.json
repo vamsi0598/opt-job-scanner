@@ -1,1 +1,20 @@
-[]
+[
+  {
+    "company": "Okta INC",
+    "title": "Manager, Site Reliability Engineer",
+    "location": "Bengaluru",
+    "apply_link": "https://www.okta.com/company/careers/opportunity/8432323?gh_jid=8432323",
+    "source": "greenhouse",
+    "first_seen": "2026-12-03T09:56:53-05:00",
+    "last_seen": "2026-12-03T09:56:53-05:00"
+  },
+  {
+    "company": "Netskope INC",
+    "title": "Site Reliability Engineer",
+    "location": "Santa Clara, California, United States",
+    "apply_link": "https://www.netskope.com/company/careers/open-positions/?gh_jid=8438470",
+    "source": "greenhouse",
+    "first_seen": "2026-12-03T09:56:53-05:00",
+    "last_seen": "2026-12-03T09:56:53-05:00"
+  }
+]
