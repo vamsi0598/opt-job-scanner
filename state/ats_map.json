@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07 18:44:05 UTC",
+  "generated_at": "2026-12-15 00:41:57 UTC",
   "matches": [
     {
       "company": "Accenture",
@@ -16,18 +16,18 @@
       "careers_url": "https://jobs.intel.com"
     },
     {
-      "company": "Capital One",
-      "platform": "workday",
-      "slug": "capitalone/Capital_One",
-      "api": "https://capitalone.wd12.myworkdayjobs.com/wday/cxs/capitalone/Capital_One/jobs",
-      "careers_url": "https://www.capitalonecareers.com"
-    },
-    {
       "company": "Citibank Na",
       "platform": "smartrecruiters",
       "slug": "citibankna",
       "api": "https://api.smartrecruiters.com/v1/companies/citibankna/postings",
       "careers_url": "https://duckduckgo.com/?q=!ducky%20Citibank%20Na%20careers"
+    },
+    {
+      "company": "Capital One",
+      "platform": "workday",
+      "slug": "capitalone/Capital_One",
+      "api": "https://capitalone.wd12.myworkdayjobs.com/wday/cxs/capitalone/Capital_One/jobs",
+      "careers_url": "https://www.capitalonecareers.com"
     },
     {
       "company": "Bank of America",
@@ -65,6 +65,13 @@
       "careers_url": "https://duckduckgo.com/?q=!ducky%20Synechron%20careers"
     },
     {
+      "company": "Bytedance INC",
+      "platform": "smartrecruiters",
+      "slug": "bytedance",
+      "api": "https://api.smartrecruiters.com/v1/companies/bytedance/postings",
+      "careers_url": "https://duckduckgo.com/?q=!ducky%20Bytedance%20careers"
+    },
+    {
       "company": "Oath Holdings INC",
       "platform": "greenhouse",
       "slug": "oath",
@@ -72,11 +79,11 @@
       "careers_url": "https://duckduckgo.com/?q=!ducky%20Oath%20careers"
     },
     {
-      "company": "Bytedance INC",
+      "company": "ServiceNow",
       "platform": "smartrecruiters",
-      "slug": "bytedance",
-      "api": "https://api.smartrecruiters.com/v1/companies/bytedance/postings",
-      "careers_url": "https://duckduckgo.com/?q=!ducky%20Bytedance%20careers"
+      "slug": "servicenow",
+      "api": "https://api.smartrecruiters.com/v1/companies/servicenow/postings",
+      "careers_url": "https://careers.servicenow.com"
     },
     {
       "company": "KPMG",
@@ -107,6 +114,13 @@
       "careers_url": "https://duckduckgo.com/?q=!ducky%20Block%20careers"
     },
     {
+      "company": "Snowflake",
+      "platform": "ashby",
+      "slug": "snowflake",
+      "api": "https://api.ashbyhq.com/posting-api/job-board/snowflake",
+      "careers_url": "https://careers.snowflake.com"
+    },
+    {
       "company": "Workday",
       "platform": "workday",
       "slug": "workday/Workday",
@@ -119,13 +133,6 @@
       "slug": "lyft",
       "api": "https://boards-api.greenhouse.io/v1/boards/lyft/jobs?content=true",
       "careers_url": "https://duckduckgo.com/?q=!ducky%20Lyft%20careers"
-    },
-    {
-      "company": "Snowflake",
-      "platform": "ashby",
-      "slug": "snowflake",
-      "api": "https://api.ashbyhq.com/posting-api/job-board/snowflake",
-      "careers_url": "https://careers.snowflake.com"
     },
     {
       "company": "Abbvie INC",
@@ -156,18 +163,18 @@
       "careers_url": "https://www.databricks.com/company/careers"
     },
     {
-      "company": "Zoox INC",
-      "platform": "lever",
-      "slug": "zoox",
-      "api": "https://api.lever.co/v0/postings/zoox?mode=json",
-      "careers_url": "https://duckduckgo.com/?q=!ducky%20Zoox%20careers"
-    },
-    {
       "company": "Wayfair LLC",
       "platform": "smartrecruiters",
       "slug": "wayfair",
       "api": "https://api.smartrecruiters.com/v1/companies/wayfair/postings",
       "careers_url": "https://duckduckgo.com/?q=!ducky%20Wayfair%20careers"
+    },
+    {
+      "company": "Zoox INC",
+      "platform": "lever",
+      "slug": "zoox",
+      "api": "https://api.lever.co/v0/postings/zoox?mode=json",
+      "careers_url": "https://duckduckgo.com/?q=!ducky%20Zoox%20careers"
     },
     {
       "company": "Iris Software INC",
@@ -422,18 +429,18 @@
       "careers_url": "https://duckduckgo.com/?q=!ducky%20Cloudflare%20careers"
     },
     {
-      "company": "Inovalon INC",
-      "platform": "ashby",
-      "slug": "inovalon",
-      "api": "https://api.ashbyhq.com/posting-api/job-board/inovalon",
-      "careers_url": "https://duckduckgo.com/?q=!ducky%20Inovalon%20careers"
-    },
-    {
       "company": "Mongodb INC",
       "platform": "greenhouse",
       "slug": "mongodb",
       "api": "https://boards-api.greenhouse.io/v1/boards/mongodb/jobs?content=true",
       "careers_url": "https://duckduckgo.com/?q=!ducky%20Mongodb%20careers"
+    },
+    {
+      "company": "Inovalon INC",
+      "platform": "ashby",
+      "slug": "inovalon",
+      "api": "https://api.ashbyhq.com/posting-api/job-board/inovalon",
+      "careers_url": "https://duckduckgo.com/?q=!ducky%20Inovalon%20careers"
     },
     {
       "company": "Activision Publishing INC",
@@ -478,18 +485,18 @@
       "careers_url": "https://duckduckgo.com/?q=!ducky%20Galaxe%20careers"
     },
     {
-      "company": "Qualtrics LLC",
-      "platform": "greenhouse",
-      "slug": "qualtrics",
-      "api": "https://boards-api.greenhouse.io/v1/boards/qualtrics/jobs?content=true",
-      "careers_url": "https://duckduckgo.com/?q=!ducky%20Qualtrics%20careers"
-    },
-    {
       "company": "Galaxy I Technologies INC",
       "platform": "smartrecruiters",
       "slug": "galaxyitechnologies",
       "api": "https://api.smartrecruiters.com/v1/companies/galaxyitechnologies/postings",
       "careers_url": "https://duckduckgo.com/?q=!ducky%20Galaxy%20I%20Technologies%20careers"
+    },
+    {
+      "company": "Qualtrics LLC",
+      "platform": "greenhouse",
+      "slug": "qualtrics",
+      "api": "https://boards-api.greenhouse.io/v1/boards/qualtrics/jobs?content=true",
+      "careers_url": "https://duckduckgo.com/?q=!ducky%20Qualtrics%20careers"
     },
     {
       "company": "University Of Nevada Reno",
@@ -499,18 +506,18 @@
       "careers_url": "https://duckduckgo.com/?q=!ducky%20University%20Of%20Nevada%20Reno%20careers"
     },
     {
-      "company": "Cirrus Logic International Semiconductor LTD",
-      "platform": "greenhouse",
-      "slug": "cirruslogic",
-      "api": "https://boards-api.greenhouse.io/v1/boards/cirruslogic/jobs?content=true",
-      "careers_url": "https://duckduckgo.com/?q=!ducky%20Cirrus%20Logic%20International%20Semiconductor%20LTD%20careers"
-    },
-    {
       "company": "United Pharma Technologies INC",
       "platform": "smartrecruiters",
       "slug": "unitedpharma",
       "api": "https://api.smartrecruiters.com/v1/companies/unitedpharma/postings",
       "careers_url": "https://duckduckgo.com/?q=!ducky%20United%20Pharma%20Technologies%20careers"
+    },
+    {
+      "company": "Cirrus Logic International Semiconductor LTD",
+      "platform": "greenhouse",
+      "slug": "cirruslogic",
+      "api": "https://boards-api.greenhouse.io/v1/boards/cirruslogic/jobs?content=true",
+      "careers_url": "https://duckduckgo.com/?q=!ducky%20Cirrus%20Logic%20International%20Semiconductor%20LTD%20careers"
     },
     {
       "company": "Mygo Consulting INC",
@@ -527,18 +534,18 @@
       "careers_url": "https://duckduckgo.com/?q=!ducky%20Symphony%20careers"
     },
     {
-      "company": "Rubrik INC",
-      "platform": "greenhouse",
-      "slug": "rubrik",
-      "api": "https://boards-api.greenhouse.io/v1/boards/rubrik/jobs?content=true",
-      "careers_url": "https://duckduckgo.com/?q=!ducky%20Rubrik%20careers"
-    },
-    {
       "company": "Maxim Integrated Products INC",
       "platform": "smartrecruiters",
       "slug": "maximintegrated",
       "api": "https://api.smartrecruiters.com/v1/companies/maximintegrated/postings",
       "careers_url": "https://duckduckgo.com/?q=!ducky%20Maxim%20Integrated%20Products%20careers"
+    },
+    {
+      "company": "Rubrik INC",
+      "platform": "greenhouse",
+      "slug": "rubrik",
+      "api": "https://boards-api.greenhouse.io/v1/boards/rubrik/jobs?content=true",
+      "careers_url": "https://duckduckgo.com/?q=!ducky%20Rubrik%20careers"
     },
     {
       "company": "Premier It Solutions LLC",
@@ -633,9 +640,9 @@
     },
     {
       "company": "Servicetitan INC",
-      "platform": "smartrecruiters",
+      "platform": "ashby",
       "slug": "servicetitan",
-      "api": "https://api.smartrecruiters.com/v1/companies/servicetitan/postings",
+      "api": "https://api.ashbyhq.com/posting-api/job-board/servicetitan",
       "careers_url": "https://duckduckgo.com/?q=!ducky%20Servicetitan%20careers"
     },
     {
@@ -660,18 +667,18 @@
       "careers_url": "https://duckduckgo.com/?q=!ducky%20Advantage%20It%20careers"
     },
     {
-      "company": "Brex INC",
-      "platform": "greenhouse",
-      "slug": "brex",
-      "api": "https://boards-api.greenhouse.io/v1/boards/brex/jobs?content=true",
-      "careers_url": "https://duckduckgo.com/?q=!ducky%20Brex%20careers"
-    },
-    {
       "company": "Apex It Systems Global Usa LLC",
       "platform": "greenhouse",
       "slug": "apexit",
       "api": "https://boards-api.greenhouse.io/v1/boards/apexit/jobs?content=true",
       "careers_url": "https://duckduckgo.com/?q=!ducky%20Apex%20It%20Systems%20Global%20careers"
+    },
+    {
+      "company": "Brex INC",
+      "platform": "greenhouse",
+      "slug": "brex",
+      "api": "https://boards-api.greenhouse.io/v1/boards/brex/jobs?content=true",
+      "careers_url": "https://duckduckgo.com/?q=!ducky%20Brex%20careers"
     },
     {
       "company": "Carvana LLC",
@@ -716,18 +723,18 @@
       "careers_url": "https://duckduckgo.com/?q=!ducky%2084%2051%20careers"
     },
     {
-      "company": "Aaa Texas LLC",
-      "platform": "smartrecruiters",
-      "slug": "aaa-texas",
-      "api": "https://api.smartrecruiters.com/v1/companies/aaa-texas/postings",
-      "careers_url": "https://duckduckgo.com/?q=!ducky%20Aaa%20Texas%20careers"
-    },
-    {
       "company": "Agap Technologies INC",
       "platform": "smartrecruiters",
       "slug": "agaptechnologies",
       "api": "https://api.smartrecruiters.com/v1/companies/agaptechnologies/postings",
       "careers_url": "https://duckduckgo.com/?q=!ducky%20Agap%20Technologies%20careers"
+    },
+    {
+      "company": "Aaa Texas LLC",
+      "platform": "smartrecruiters",
+      "slug": "aaa-texas",
+      "api": "https://api.smartrecruiters.com/v1/companies/aaa-texas/postings",
+      "careers_url": "https://duckduckgo.com/?q=!ducky%20Aaa%20Texas%20careers"
     },
     {
       "company": "Akvarr INC",
@@ -758,25 +765,11 @@
       "careers_url": "https://duckduckgo.com/?q=!ducky%20Oportun%20careers"
     },
     {
-      "company": "Saviynt INC",
-      "platform": "lever",
-      "slug": "saviynt",
-      "api": "https://api.lever.co/v0/postings/saviynt?mode=json",
-      "careers_url": "https://duckduckgo.com/?q=!ducky%20Saviynt%20careers"
-    },
-    {
       "company": "Alten Technology Usa INC",
       "platform": "greenhouse",
       "slug": "altentechnologyusa",
       "api": "https://boards-api.greenhouse.io/v1/boards/altentechnologyusa/jobs?content=true",
       "careers_url": "https://duckduckgo.com/?q=!ducky%20Alten%20Technology%20careers"
-    },
-    {
-      "company": "Nuro INC",
-      "platform": "greenhouse",
-      "slug": "nuro",
-      "api": "https://boards-api.greenhouse.io/v1/boards/nuro/jobs?content=true",
-      "careers_url": "https://duckduckgo.com/?q=!ducky%20Nuro%20careers"
     },
     {
       "company": "Nous Infosystems INC",
@@ -786,11 +779,11 @@
       "careers_url": "https://duckduckgo.com/?q=!ducky%20Nous%20Infosystems%20careers"
     },
     {
-      "company": "Staid Logic LLC",
-      "platform": "smartrecruiters",
-      "slug": "staidlogic",
-      "api": "https://api.smartrecruiters.com/v1/companies/staidlogic/postings",
-      "careers_url": "https://duckduckgo.com/?q=!ducky%20Staid%20Logic%20careers"
+      "company": "Nuro INC",
+      "platform": "greenhouse",
+      "slug": "nuro",
+      "api": "https://boards-api.greenhouse.io/v1/boards/nuro/jobs?content=true",
+      "careers_url": "https://duckduckgo.com/?q=!ducky%20Nuro%20careers"
     },
     {
       "company": "Siri Software Solutions LLC",
@@ -798,6 +791,13 @@
       "slug": "sirisoftwaresolutions",
       "api": "https://api.smartrecruiters.com/v1/companies/sirisoftwaresolutions/postings",
       "careers_url": "https://duckduckgo.com/?q=!ducky%20Siri%20Software%20careers"
+    },
+    {
+      "company": "Staid Logic LLC",
+      "platform": "smartrecruiters",
+      "slug": "staidlogic",
+      "api": "https://api.smartrecruiters.com/v1/companies/staidlogic/postings",
+      "careers_url": "https://duckduckgo.com/?q=!ducky%20Staid%20Logic%20careers"
     },
     {
       "company": "Sydata INC",
@@ -814,18 +814,18 @@
       "careers_url": "https://duckduckgo.com/?q=!ducky%20Torc%20Robotics%20careers"
     },
     {
-      "company": "Toshiba Global Commerce Solutions INC",
-      "platform": "greenhouse",
-      "slug": "toshibaglobalcommercesolutions",
-      "api": "https://boards-api.greenhouse.io/v1/boards/toshibaglobalcommercesolutions/jobs?content=true",
-      "careers_url": "https://duckduckgo.com/?q=!ducky%20Toshiba%20Global%20Commerce%20careers"
-    },
-    {
       "company": "Tripadvisor LLC",
       "platform": "greenhouse",
       "slug": "tripadvisor",
       "api": "https://boards-api.greenhouse.io/v1/boards/tripadvisor/jobs?content=true",
       "careers_url": "https://duckduckgo.com/?q=!ducky%20Tripadvisor%20careers"
+    },
+    {
+      "company": "Toshiba Global Commerce Solutions INC",
+      "platform": "greenhouse",
+      "slug": "toshibaglobalcommercesolutions",
+      "api": "https://boards-api.greenhouse.io/v1/boards/toshibaglobalcommercesolutions/jobs?content=true",
+      "careers_url": "https://duckduckgo.com/?q=!ducky%20Toshiba%20Global%20Commerce%20careers"
     },
     {
       "company": "Chargepoint INC",
@@ -905,18 +905,18 @@
       "careers_url": "https://duckduckgo.com/?q=!ducky%20Cargurus%20careers"
     },
     {
-      "company": "Hitachi Solutions America LTD Hsal",
-      "platform": "smartrecruiters",
-      "slug": "hitachisolutions",
-      "api": "https://api.smartrecruiters.com/v1/companies/hitachisolutions/postings",
-      "careers_url": "https://duckduckgo.com/?q=!ducky%20Hitachi%20LTD%20Hsal%20careers"
-    },
-    {
       "company": "Illumio INC",
       "platform": "ashby",
       "slug": "illumio",
       "api": "https://api.ashbyhq.com/posting-api/job-board/illumio",
       "careers_url": "https://duckduckgo.com/?q=!ducky%20Illumio%20careers"
+    },
+    {
+      "company": "Hitachi Solutions America LTD Hsal",
+      "platform": "smartrecruiters",
+      "slug": "hitachisolutions",
+      "api": "https://api.smartrecruiters.com/v1/companies/hitachisolutions/postings",
+      "careers_url": "https://duckduckgo.com/?q=!ducky%20Hitachi%20LTD%20Hsal%20careers"
     },
     {
       "company": "Next Gen Software Solutions LLC",
@@ -1059,18 +1059,18 @@
       "careers_url": "https://duckduckgo.com/?q=!ducky%20Appian%20careers"
     },
     {
-      "company": "Cdk Global LLC",
-      "platform": "smartrecruiters",
-      "slug": "cdkglobal",
-      "api": "https://api.smartrecruiters.com/v1/companies/cdkglobal/postings",
-      "careers_url": "https://duckduckgo.com/?q=!ducky%20Cdk%20Global%20careers"
-    },
-    {
       "company": "Centraprise CORP",
       "platform": "smartrecruiters",
       "slug": "centraprise",
       "api": "https://api.smartrecruiters.com/v1/companies/centraprise/postings",
       "careers_url": "https://duckduckgo.com/?q=!ducky%20Centraprise%20careers"
+    },
+    {
+      "company": "Cdk Global LLC",
+      "platform": "smartrecruiters",
+      "slug": "cdkglobal",
+      "api": "https://api.smartrecruiters.com/v1/companies/cdkglobal/postings",
+      "careers_url": "https://duckduckgo.com/?q=!ducky%20Cdk%20Global%20careers"
     },
     {
       "company": "Devcare Solutions LTD",
@@ -1164,13 +1164,6 @@
       "careers_url": "https://duckduckgo.com/?q=!ducky%20Figma%20careers"
     },
     {
-      "company": "Impossible Foods INC",
-      "platform": "ashby",
-      "slug": "impossible-foods",
-      "api": "https://api.ashbyhq.com/posting-api/job-board/impossible-foods",
-      "careers_url": "https://duckduckgo.com/?q=!ducky%20Impossible%20Foods%20careers"
-    },
-    {
       "company": "Iron Mountain Information Management LLC",
       "platform": "smartrecruiters",
       "slug": "ironmountain",
@@ -1206,18 +1199,18 @@
       "careers_url": "https://duckduckgo.com/?q=!ducky%20Raytheon%20Technologies%20careers"
     },
     {
-      "company": "Snaplogic INC",
-      "platform": "lever",
-      "slug": "snaplogic",
-      "api": "https://api.lever.co/v0/postings/snaplogic?mode=json",
-      "careers_url": "https://duckduckgo.com/?q=!ducky%20Snaplogic%20careers"
-    },
-    {
       "company": "Robert Bosch Automotive Steering LLC",
       "platform": "smartrecruiters",
       "slug": "robertbosch",
       "api": "https://api.smartrecruiters.com/v1/companies/robertbosch/postings",
       "careers_url": "https://duckduckgo.com/?q=!ducky%20Robert%20Bosch%20Automotive%20Steering%20careers"
+    },
+    {
+      "company": "Snaplogic INC",
+      "platform": "lever",
+      "slug": "snaplogic",
+      "api": "https://api.lever.co/v0/postings/snaplogic?mode=json",
+      "careers_url": "https://duckduckgo.com/?q=!ducky%20Snaplogic%20careers"
     },
     {
       "company": "Sriven Systems INC",
@@ -1234,18 +1227,18 @@
       "careers_url": "https://duckduckgo.com/?q=!ducky%20Techlance%20careers"
     },
     {
-      "company": "Tech Tammina LLC",
-      "platform": "smartrecruiters",
-      "slug": "techtammina",
-      "api": "https://api.smartrecruiters.com/v1/companies/techtammina/postings",
-      "careers_url": "https://duckduckgo.com/?q=!ducky%20Tech%20Tammina%20careers"
-    },
-    {
       "company": "Ttec Digital LLC",
       "platform": "lever",
       "slug": "ttecdigital",
       "api": "https://api.lever.co/v0/postings/ttecdigital?mode=json",
       "careers_url": "https://duckduckgo.com/?q=!ducky%20Ttec%20Digital%20careers"
+    },
+    {
+      "company": "Tech Tammina LLC",
+      "platform": "smartrecruiters",
+      "slug": "techtammina",
+      "api": "https://api.smartrecruiters.com/v1/companies/techtammina/postings",
+      "careers_url": "https://duckduckgo.com/?q=!ducky%20Tech%20Tammina%20careers"
     },
     {
       "company": "Xenon Infotek INC",
@@ -1304,18 +1297,18 @@
       "careers_url": "https://duckduckgo.com/?q=!ducky%20Kellton%20Tech%20careers"
     },
     {
-      "company": "Legend Biotech",
-      "platform": "smartrecruiters",
-      "slug": "legendbiotech",
-      "api": "https://api.smartrecruiters.com/v1/companies/legendbiotech/postings",
-      "careers_url": "https://duckduckgo.com/?q=!ducky%20Legend%20Biotech%20careers"
-    },
-    {
       "company": "Kimberly Clark Usa LLC",
       "platform": "smartrecruiters",
       "slug": "kimberlyclark",
       "api": "https://api.smartrecruiters.com/v1/companies/kimberlyclark/postings",
       "careers_url": "https://duckduckgo.com/?q=!ducky%20Kimberly%20Clark%20careers"
+    },
+    {
+      "company": "Legend Biotech",
+      "platform": "smartrecruiters",
+      "slug": "legendbiotech",
+      "api": "https://api.smartrecruiters.com/v1/companies/legendbiotech/postings",
+      "careers_url": "https://duckduckgo.com/?q=!ducky%20Legend%20Biotech%20careers"
     },
     {
       "company": "Maxima Consulting INC",
@@ -1360,18 +1353,18 @@
       "careers_url": "https://duckduckgo.com/?q=!ducky%20Seventynine%20careers"
     },
     {
-      "company": "Thumbtack INC",
-      "platform": "ashby",
-      "slug": "thumbtack",
-      "api": "https://api.ashbyhq.com/posting-api/job-board/thumbtack",
-      "careers_url": "https://duckduckgo.com/?q=!ducky%20Thumbtack%20careers"
-    },
-    {
       "company": "Tower Research Capital LLC",
       "platform": "greenhouse",
       "slug": "towerresearchcapital",
       "api": "https://boards-api.greenhouse.io/v1/boards/towerresearchcapital/jobs?content=true",
       "careers_url": "https://duckduckgo.com/?q=!ducky%20Tower%20Research%20Capital%20careers"
+    },
+    {
+      "company": "Thumbtack INC",
+      "platform": "ashby",
+      "slug": "thumbtack",
+      "api": "https://api.ashbyhq.com/posting-api/job-board/thumbtack",
+      "careers_url": "https://duckduckgo.com/?q=!ducky%20Thumbtack%20careers"
     },
     {
       "company": "Twist Bioscience Corporation",
@@ -1409,18 +1402,18 @@
       "careers_url": "https://duckduckgo.com/?q=!ducky%20Ah%20Infotech%20careers"
     },
     {
-      "company": "Amplitude INC",
-      "platform": "ashby",
-      "slug": "amplitude",
-      "api": "https://api.ashbyhq.com/posting-api/job-board/amplitude",
-      "careers_url": "https://duckduckgo.com/?q=!ducky%20Amplitude%20careers"
-    },
-    {
       "company": "Alpha Numero Technology Solutions",
       "platform": "smartrecruiters",
       "slug": "alphanumero",
       "api": "https://api.smartrecruiters.com/v1/companies/alphanumero/postings",
       "careers_url": "https://duckduckgo.com/?q=!ducky%20Alpha%20Numero%20Technology%20careers"
+    },
+    {
+      "company": "Amplitude INC",
+      "platform": "ashby",
+      "slug": "amplitude",
+      "api": "https://api.ashbyhq.com/posting-api/job-board/amplitude",
+      "careers_url": "https://duckduckgo.com/?q=!ducky%20Amplitude%20careers"
     },
     {
       "company": "Ardor It Solutions INC",
@@ -1500,13 +1493,6 @@
       "careers_url": "https://duckduckgo.com/?q=!ducky%20Racedog%20LTD%20careers"
     },
     {
-      "company": "Smartint Technologies LLC",
-      "platform": "smartrecruiters",
-      "slug": "smartinttechnologies",
-      "api": "https://api.smartrecruiters.com/v1/companies/smartinttechnologies/postings",
-      "careers_url": "https://duckduckgo.com/?q=!ducky%20Smartint%20Technologies%20careers"
-    },
-    {
       "company": "Sodexo INC",
       "platform": "smartrecruiters",
       "slug": "sodexo",
@@ -1519,6 +1505,13 @@
       "slug": "sophos",
       "api": "https://api.lever.co/v0/postings/sophos?mode=json",
       "careers_url": "https://duckduckgo.com/?q=!ducky%20Sophos%20careers"
+    },
+    {
+      "company": "Smartint Technologies LLC",
+      "platform": "smartrecruiters",
+      "slug": "smartinttechnologies",
+      "api": "https://api.smartrecruiters.com/v1/companies/smartinttechnologies/postings",
+      "careers_url": "https://duckduckgo.com/?q=!ducky%20Smartint%20Technologies%20careers"
     },
     {
       "company": "Taxbit INC",
@@ -1563,18 +1556,18 @@
       "careers_url": "https://duckduckgo.com/?q=!ducky%20Upwork%20careers"
     },
     {
-      "company": "Worldquant LLC",
-      "platform": "greenhouse",
-      "slug": "worldquant",
-      "api": "https://boards-api.greenhouse.io/v1/boards/worldquant/jobs?content=true",
-      "careers_url": "https://duckduckgo.com/?q=!ducky%20Worldquant%20careers"
-    },
-    {
       "company": "We Work Management LLC",
       "platform": "smartrecruiters",
       "slug": "wework",
       "api": "https://api.smartrecruiters.com/v1/companies/wework/postings",
       "careers_url": "https://duckduckgo.com/?q=!ducky%20We%20Work%20Management%20careers"
+    },
+    {
+      "company": "Worldquant LLC",
+      "platform": "greenhouse",
+      "slug": "worldquant",
+      "api": "https://boards-api.greenhouse.io/v1/boards/worldquant/jobs?content=true",
+      "careers_url": "https://duckduckgo.com/?q=!ducky%20Worldquant%20careers"
     },
     {
       "company": "Appsboat INC",
@@ -1696,18 +1689,18 @@
       "careers_url": "https://duckduckgo.com/?q=!ducky%20Medeanalytics%20careers"
     },
     {
-      "company": "Narvar INC",
-      "platform": "greenhouse",
-      "slug": "narvar",
-      "api": "https://boards-api.greenhouse.io/v1/boards/narvar/jobs?content=true",
-      "careers_url": "https://duckduckgo.com/?q=!ducky%20Narvar%20careers"
-    },
-    {
       "company": "My3tech INC",
       "platform": "smartrecruiters",
       "slug": "my3tech",
       "api": "https://api.smartrecruiters.com/v1/companies/my3tech/postings",
       "careers_url": "https://duckduckgo.com/?q=!ducky%20My3tech%20careers"
+    },
+    {
+      "company": "Narvar INC",
+      "platform": "greenhouse",
+      "slug": "narvar",
+      "api": "https://boards-api.greenhouse.io/v1/boards/narvar/jobs?content=true",
+      "careers_url": "https://duckduckgo.com/?q=!ducky%20Narvar%20careers"
     },
     {
       "company": "Nerdwallet INC",
@@ -1745,18 +1738,18 @@
       "careers_url": "https://duckduckgo.com/?q=!ducky%20Salem%20Infotech%20careers"
     },
     {
-      "company": "Squarespace INC",
-      "platform": "greenhouse",
-      "slug": "squarespace",
-      "api": "https://boards-api.greenhouse.io/v1/boards/squarespace/jobs?content=true",
-      "careers_url": "https://duckduckgo.com/?q=!ducky%20Squarespace%20careers"
-    },
-    {
       "company": "Smart Energy Systems INC Dba Smart Energy Water",
       "platform": "lever",
       "slug": "smartenergy",
       "api": "https://api.lever.co/v0/postings/smartenergy?mode=json",
       "careers_url": "https://duckduckgo.com/?q=!ducky%20Smart%20Energy%20Systems%20Dba%20Smart%20Energy%20Water%20careers"
+    },
+    {
+      "company": "Squarespace INC",
+      "platform": "greenhouse",
+      "slug": "squarespace",
+      "api": "https://boards-api.greenhouse.io/v1/boards/squarespace/jobs?content=true",
+      "careers_url": "https://duckduckgo.com/?q=!ducky%20Squarespace%20careers"
     },
     {
       "company": "Sutter Health Dba Sutter Health System Office",
@@ -1906,13 +1899,6 @@
       "careers_url": "https://duckduckgo.com/?q=!ducky%20Hni%20careers"
     },
     {
-      "company": "Houzz INC",
-      "platform": "lever",
-      "slug": "houzz",
-      "api": "https://api.lever.co/v0/postings/houzz?mode=json",
-      "careers_url": "https://duckduckgo.com/?q=!ducky%20Houzz%20careers"
-    },
-    {
       "company": "Hinge Health INC",
       "platform": "ashby",
       "slug": "hinge-health",
@@ -1925,6 +1911,13 @@
       "slug": "hottopic",
       "api": "https://api.lever.co/v0/postings/hottopic?mode=json",
       "careers_url": "https://duckduckgo.com/?q=!ducky%20Hot%20Topic%20careers"
+    },
+    {
+      "company": "Houzz INC",
+      "platform": "lever",
+      "slug": "houzz",
+      "api": "https://api.lever.co/v0/postings/houzz?mode=json",
+      "careers_url": "https://duckduckgo.com/?q=!ducky%20Houzz%20careers"
     },
     {
       "company": "Intersystems Corporation",
@@ -1969,18 +1962,18 @@
       "careers_url": "https://duckduckgo.com/?q=!ducky%20Keshav%20Consulting%20careers"
     },
     {
-      "company": "Long Finch Technologies LLC",
-      "platform": "smartrecruiters",
-      "slug": "longfinch",
-      "api": "https://api.smartrecruiters.com/v1/companies/longfinch/postings",
-      "careers_url": "https://duckduckgo.com/?q=!ducky%20Long%20Finch%20Technologies%20careers"
-    },
-    {
       "company": "Masimo Corporation",
       "platform": "smartrecruiters",
       "slug": "masimo",
       "api": "https://api.smartrecruiters.com/v1/companies/masimo/postings",
       "careers_url": "https://duckduckgo.com/?q=!ducky%20Masimo%20careers"
+    },
+    {
+      "company": "Long Finch Technologies LLC",
+      "platform": "smartrecruiters",
+      "slug": "longfinch",
+      "api": "https://api.smartrecruiters.com/v1/companies/longfinch/postings",
+      "careers_url": "https://duckduckgo.com/?q=!ducky%20Long%20Finch%20Technologies%20careers"
     },
     {
       "company": "Optimal INC",
@@ -2389,18 +2382,18 @@
       "careers_url": "https://duckduckgo.com/?q=!ducky%20Simplisafe%20careers"
     },
     {
-      "company": "Socure INC",
-      "platform": "ashby",
-      "slug": "socure",
-      "api": "https://api.ashbyhq.com/posting-api/job-board/socure",
-      "careers_url": "https://duckduckgo.com/?q=!ducky%20Socure%20careers"
-    },
-    {
       "company": "Smarsh INC",
       "platform": "lever",
       "slug": "smarsh",
       "api": "https://api.lever.co/v0/postings/smarsh?mode=json",
       "careers_url": "https://duckduckgo.com/?q=!ducky%20Smarsh%20careers"
+    },
+    {
+      "company": "Socure INC",
+      "platform": "ashby",
+      "slug": "socure",
+      "api": "https://api.ashbyhq.com/posting-api/job-board/socure",
+      "careers_url": "https://duckduckgo.com/?q=!ducky%20Socure%20careers"
     },
     {
       "company": "Softworld LLC",
