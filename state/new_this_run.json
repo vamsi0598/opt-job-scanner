@@ -1,47 +1,11 @@
 [
   {
-    "company": "Capital One",
-    "title": "Integration Engineer 3 - (DevOps, CI/CD, Kubernetes, Terraform)",
-    "location": "4 Locations",
-    "apply_link": "https://www.capitalonecareers.com/job/Richmond-VA/Integration-Engineer-3_R1006057-1",
-    "source": "workday",
-    "first_seen": "2026-12-16T15:58:12-05:00",
-    "last_seen": "2026-12-16T15:58:12-05:00"
-  },
-  {
-    "company": "Okta INC",
-    "title": "Sr. Site Reliability Engineer, Kubernetes",
-    "location": "San Francisco, CA, United States",
-    "apply_link": "https://www.okta.com/company/careers/job-listing/?gh_jid=8359941",
+    "company": "Zscaler INC",
+    "title": "Sr Staff Site Reliability Engineer, Cloud Infrastructure & Operations",
+    "location": "Santa Clara, California, USA",
+    "apply_link": "https://job-boards.greenhouse.io/zscaler/jobs/5328936007",
     "source": "greenhouse",
-    "first_seen": "2026-12-16T15:58:12-05:00",
-    "last_seen": "2026-12-16T15:58:12-05:00"
-  },
-  {
-    "company": "Five9 INC",
-    "title": "Senior DevOps Network Engineer - Operations ",
-    "location": "San Ramon, CA (Hybrid)",
-    "apply_link": "https://www.five9.com/about/careers/job-detail?gh_jid=6294413004",
-    "source": "greenhouse",
-    "first_seen": "2026-12-16T15:58:12-05:00",
-    "last_seen": "2026-12-16T15:58:12-05:00"
-  },
-  {
-    "company": "Five9 INC",
-    "title": "Senior DevOps Network Engineer - Operations ",
-    "location": "Irving, TX (Hybrid)",
-    "apply_link": "https://www.five9.com/about/careers/job-detail?gh_jid=6294551004",
-    "source": "greenhouse",
-    "first_seen": "2026-12-16T15:58:12-05:00",
-    "last_seen": "2026-12-16T15:58:12-05:00"
-  },
-  {
-    "company": "Verisign INC",
-    "title": "Site Reliability Engineer - Kubernetes",
-    "location": "Villars-sur-Gl\u00e2ne,Fribourg,Switzerland",
-    "apply_link": "https://job-boards.greenhouse.io/verisign/jobs/8235764003",
-    "source": "greenhouse",
-    "first_seen": "2026-12-16T15:58:12-05:00",
-    "last_seen": "2026-12-16T15:58:12-05:00"
+    "first_seen": "2026-12-17T12:51:58-05:00",
+    "last_seen": "2026-12-17T12:51:58-05:00"
   }
 ]
